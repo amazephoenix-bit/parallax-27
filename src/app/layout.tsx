@@ -23,7 +23,7 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://parallax-event.vercel.app"),
+  metadataBase: new URL("https://parallax-27.vercel.app"),
   title: EVENT_CONFIG.meta.title,
   description: EVENT_CONFIG.meta.description,
   keywords: [...EVENT_CONFIG.meta.keywords],
