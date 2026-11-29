@@ -1,8 +1,6 @@
 import { EVENT_CONFIG } from "@/data/event-config";
 
 export function Footer() {
-  const currentYear = new Date().getFullYear();
-
   return (
     <footer className="relative border-t border-white/[0.06] bg-[#030308]" role="contentinfo">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 md:py-20">
@@ -67,10 +65,7 @@ export function Footer() {
 
         {/* Bottom Bar */}
         <div className="mt-16 pt-8 border-t border-white/[0.04]">
-          <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
-            <p className="text-xs text-slate-600">
-              &copy; {currentYear} {EVENT_CONFIG.name} • {EVENT_CONFIG.institution.name}
-            </p>
+          <div className="flex items-center justify-center">
             <p className="text-xs text-slate-600 tracking-wider">
               {EVENT_CONFIG.type} • {EVENT_CONFIG.date} {EVENT_CONFIG.year}
             </p>
