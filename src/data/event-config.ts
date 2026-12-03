@@ -99,35 +99,39 @@ export const EVENT_CONFIG = {
   ],
 
   // ── Prizes ─────────────────────────────────────────────────────────────
-  // PLACEHOLDER: Replace with official prize information when available
   prizes: {
-    status: "coming-soon" as const,
-    headline: "Prizes — Coming Soon",
+    status: "announced" as const,
+    headline: "Prizes",
     items: [
       {
         place: "1st Place",
-        prize: "To Be Announced",
+        prize: "₹5,000",
         icon: "🥇",
       },
       {
         place: "2nd Place",
-        prize: "To Be Announced",
+        prize: "₹3,000",
         icon: "🥈",
       },
       {
         place: "3rd Place",
-        prize: "To Be Announced",
+        prize: "₹1,000",
         icon: "🥉",
       },
     ],
   },
 
   // ── Sponsors ───────────────────────────────────────────────────────────
-  // PLACEHOLDER: Replace with actual sponsor details when available
   sponsors: {
-    status: "coming-soon" as const,
+    status: "announced" as const,
     headline: "Our Sponsors",
-    items: [] as { name: string; logo: string; tier: string }[],
+    items: [
+      {
+        name: "ABNEZER — Stone of Help",
+        logo: "/assets/logos/abnezer-logo.png",
+        tier: "Event Sponsor",
+      },
+    ] as { name: string; logo: string; tier: string }[],
   },
 
   // ── Contact ────────────────────────────────────────────────────────────
