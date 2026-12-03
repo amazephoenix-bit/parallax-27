@@ -100,7 +100,7 @@ export const EVENT_CONFIG = {
 
   // ── Prizes ─────────────────────────────────────────────────────────────
   prizes: {
-    status: "announced" as const,
+    status: "announced" as "announced" | "coming-soon",
     headline: "Prizes",
     items: [
       {
@@ -123,7 +123,7 @@ export const EVENT_CONFIG = {
 
   // ── Sponsors ───────────────────────────────────────────────────────────
   sponsors: {
-    status: "announced" as const,
+    status: "announced" as "announced" | "coming-soon",
     headline: "Our Sponsors",
     items: [
       {
