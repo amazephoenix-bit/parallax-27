@@ -57,12 +57,10 @@ export const EVENT_CONFIG = {
   },
 
   // ── Registration ───────────────────────────────────────────────────────
-  // PLACEHOLDER: Replace this URL with the actual registration link
-  registrationUrl: "#",
+  registrationUrl: "https://kjusys-events.kristujayanti.edu.in/#/?id=6b123c7842e2e605e20fdb49",
 
   // ── Brochure ───────────────────────────────────────────────────────────
-  // PLACEHOLDER: Replace with the actual brochure PDF URL
-  brochureUrl: "#",
+  brochureUrl: "https://kjusys-events.kristujayanti.edu.in/#/?id=6b123c7842e2e605e20fdb49",
 
   // ── About Section ──────────────────────────────────────────────────────
   about: {

@@ -120,6 +120,16 @@ export function Navbar() {
                 {link.label}
               </a>
             ))}
+            <a
+              href={EVENT_CONFIG.registrationUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={handleNavClick}
+              className="mt-2 px-8 py-3 text-base font-semibold tracking-wider text-white uppercase rounded-xl bg-gradient-to-r from-[#38bdf8] via-[#8b5cf6] to-[#d946ef] hover:opacity-90 transition-opacity duration-300"
+              tabIndex={isMobileMenuOpen ? 0 : -1}
+            >
+              Register
+            </a>
           </div>
         </div>
       </header>
